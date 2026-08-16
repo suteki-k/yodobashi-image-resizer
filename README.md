@@ -1,6 +1,5 @@
-# Yodobashi Image Resizer (Amazon Style)
-
-ヨドバシカメラの商品一覧画像をAmazonスタイルに拡大するUserscriptです。
+# Yodobashi Image Resizer
+ヨドバシカメラの商品一覧画像を拡大するUserscriptです。
 
 ## 機能
 
