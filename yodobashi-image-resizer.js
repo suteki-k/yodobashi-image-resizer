@@ -4,7 +4,7 @@
 // @version      2.0.0
 // @description  ヨドバシカメラの商品一覧画像をAmazonスタイルのサイズに拡大して見やすくする
 // @author       zzznu
-// @license      MIT
+// @license      LicenseRef-MITNC-1.0
 // @match        https://www.yodobashi.com/*
 // @grant        none
 // @run-at       document-start

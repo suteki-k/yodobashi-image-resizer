@@ -26,4 +26,4 @@ https://raw.githubusercontent.com/zzznu/yodobashi-image-resizer/main/yodobashi-i
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`)
